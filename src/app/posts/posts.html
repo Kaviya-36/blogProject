@@ -1,0 +1,23 @@
+<p class="title">Post works!</p>
+
+<button class="load-btn" (click)="getPosts()">Get All Post Details</button>
+
+@if(posts().length > 0)
+{
+   <div class="post-container">
+    @for(post of posts(); track post.id)
+    {
+        <div class="post-card">
+            <h3>{{post.title}}</h3>
+            <p>{{post.body}}</p>
+            <p><strong>Tags:</strong> {{post.tags}}</p>
+            <p class="reactions">
+              <span class="like">👍 {{post.reactions.likes}}</span>
+              <span class="dislike">👎 {{post.reactions.dislikes}}</span>
+            </p>
+            <p><strong>Views:</strong> {{post.views}}</p>
+            <p><strong>User:</strong> {{post.userId}}</p>
+        </div>
+    }
+   </div>
+}

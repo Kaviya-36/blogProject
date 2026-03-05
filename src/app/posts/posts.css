@@ -1,0 +1,119 @@
+/* Page background */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8; /* soft light background */
+  margin: 0;
+  padding: 20px;
+}
+
+/* Page title */
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1976d2;
+  text-align: center;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+/* Reactions row styling */
+.post-card .reactions {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.post-card .reactions .like {
+  color: #2e7d32; /* green for likes */
+}
+
+.post-card .reactions .dislike {
+  color: #c62828; /* red for dislikes */
+}
+/* Button style */
+.load-btn {
+  display: block;
+  margin: 0 auto 30px auto;
+  padding: 12px 22px;
+  font-size: 16px;
+  font-weight: 600;
+  background-color: #1976d2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.load-btn:hover {
+  background-color: #125ea8;
+  transform: scale(1.05);
+}
+
+/* Grid layout for posts */
+.post-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 25px;
+}
+
+/* Post card style */
+.post-card {
+  background: linear-gradient(135deg, #ffffff, #e0f7ff); /* white → light blue gradient */
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Post title */
+.post-card h3 {
+  margin-top: 0;
+  font-size: 20px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Post body */
+.post-card p {
+  margin: 6px 0;
+  color: #555;
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+/* Tags as badges */
+.post-card p strong {
+  color: #1976d2;
+}
+
+/* Optional: Add colored badges for tags if needed */
+.post-card .tags span {
+  background-color: #1976d2;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  margin-right: 4px;
+}
+
+/* Footer / reactions */
+.post-card .footer {
+  margin-top: 15px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #777;
+}
+
+.post-card .footer .reactions {
+  color: #e63946; /* red for reactions */
+  font-weight: 600;
+}
